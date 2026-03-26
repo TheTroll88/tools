@@ -1,0 +1,32 @@
+# Configuration
+#
+# Copy this file to config.json and fill in your values.
+# All tools read from config.json in the repo root.
+#
+# NEVER commit config.json — it contains your API keys.
+# Only config.example.json is tracked by git.
+{
+  "bots": [
+    {
+      "name": "Bot_1",
+      "api_key": "YOUR_BANKR_API_KEY_HERE",
+      "enabled": true
+    },
+    {
+      "name": "Bot_2",
+      "api_key": "YOUR_BANKR_API_KEY_2_HERE",
+      "enabled": true
+    }
+  ],
+
+  "mining": {
+    "mode": "comprehension",
+    "min_free_balance": 5000000,
+    "auto_claim": true
+  },
+
+  "staking": {
+    "target_tier": 1,
+    "auto_rebalance": false
+  }
+}
